@@ -3,7 +3,7 @@
 **ASA (Automatic Slide Advancer)** is a Python desktop application that displays song lyrics in a clean presentation window, advancing slides automatically from `.lrc` lyric files.
 
 ## 🚀 Features (v1.2)
-- **`.lrc` File Support:** Load any standard `.lrc` lyric file via the file picker (`📂 Open .lrc`) or auto-load `parabens.lrc`.
+- **`.lrc` File Support:** Load any standard `.lrc` lyric file via the file picker (`📂 Open .lrc`) or auto-load `happybithday.lrc`.
 - **Sync Maker Tool (`sync_maker.py`):** Easily generate `.lrc` files by tapping `Enter` along with the music.
 - **Full Playback Controls:** Play, Pause, Resume, Restart, and manually skip slides (`Space` and `Right Arrow` shortcuts).
 - **Presentation Window:** Dark-mode `tkinter` UI with next-line preview and `F11` fullscreen mode.
