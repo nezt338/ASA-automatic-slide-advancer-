@@ -107,10 +107,10 @@ class ASAWindow:
         self.root.bind("<space>", lambda e: self.toggle_play())
         self.root.bind("<Right>", lambda e: self.skip_slide())
 
-        # Auto-load parabens.lrc if present in the same folder
-        if os.path.exists("parabens.lrc"):
-            self.slides = parse_lrc("parabens.lrc")
-            self.lyric_label.config(text="Loaded: parabens.lrc\nPress Play to start!")
+        # Auto-load happybirthday.lrc if present in the same folder
+        if os.path.exists("happybirthday.lrc"):
+            self.slides = parse_lrc("happybirthday.lrc")
+            self.lyric_label.config(text="Loaded: happybirthday.lrc\nPress Play to start!")
 
         self.update_loop()
 
